@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFDD0; /* Cream */
+  --foreground: #1c1917; /* Charcoal */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-red: #7f1d1d; /* Deep Red/Maroon */
+  --color-brand-gold: #b45309; /* Gold/Amber */
+  --color-brand-cream: #FFFDD0; /* Cream */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1c1917; /* Dark charcoal */
+    --foreground: #FFFDD0; /* Cream */
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
